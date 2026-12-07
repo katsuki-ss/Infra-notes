@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+  <link rel="stylesheet" href="{{ '/assets/diary.css' | relative_url }}">
+</head>
+<body>
+  <header class="masthead"><a href="{{ '/' | relative_url }}">{{ site.title | escape }}</a></header>
+  <main class="page">{{ content }}</main>
+</body>
+</html>

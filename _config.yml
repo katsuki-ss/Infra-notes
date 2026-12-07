@@ -1,0 +1,12 @@
+title: "infra-学习日记"
+lang: zh-CN
+timezone: Asia/Shanghai
+permalink: /notes/:year/:month/:day/:title/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+exclude:
+  - README.md

@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<nav aria-label="日期导航" class="crumbs">
+  <a href="{{ '/' | relative_url }}#years">年份</a>
+  <a href="{{ '/' | relative_url }}#y-{{ page.date | date: '%Y' }}">{{ page.date | date: "%Y" }} 年</a>
+  <a href="{{ '/' | relative_url }}#m-{{ page.date | date: '%Y-%m' }}">{{ page.date | date: "%m" | plus: 0 }} 月</a>
+  <a href="{{ '/' | relative_url }}#d-{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%d" | plus: 0 }} 日</a>
+</nav>
+<article>
+  <h1>{{ page.title | escape }}</h1>
+  <div class="prose" data-entry-body>{{ content }}</div>
+</article>
